@@ -763,7 +763,7 @@
 
 ## PHP 
 
-- [damsmcfly/earlog](https://github.com/damsmcfly/earlog) - Self-hosted, ListenBrainz-compatible scrobbling server. Import your listening history from Last.fm, ListenBrainz, Spotify, Maloja, Koito or a Rockbox player.
+- [damsmcfly/earlog](https://github.com/damsmcfly/earlog) - earlog is a self-hosted, ListenBrainz-compatible scrobbling server. Import your listening history from Last.fm, ListenBrainz, Spotify, Maloja, Koito or a Rockbox player.
 - [FreshRSS/FreshRSS](https://github.com/FreshRSS/FreshRSS) - A free, self-hostable news aggregator…
 - [linuxserver/Heimdall](https://github.com/linuxserver/Heimdall) - An Application dashboard and launcher
 - [aaronpk/webmention.io](https://github.com/aaronpk/webmention.io) - Easily enable webmentions on any web site
@@ -905,7 +905,7 @@
 
 ## Rust 
 
-- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.3 rewritten in Rust.
+- [horizon-rust/horizon](https://github.com/horizon-rust/horizon) - Minecraft 26.4 rewritten in Rust.
 - [ultraworkers/claw-code](https://github.com/ultraworkers/claw-code) - An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
 - [modrinth/code](https://github.com/modrinth/code) - The Modrinth monorepo containing all code which powers Modrinth!
 - [tauri-apps/tauri](https://github.com/tauri-apps/tauri) - Build smaller, faster, and more secure desktop and mobile applications with a web frontend.
