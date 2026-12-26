@@ -1199,7 +1199,7 @@
 - [kelvien/vscode-hue](https://github.com/kelvien/vscode-hue) - VS Code extension to control your Hue lights! 💡☀️🌊
 - [Redocly/redoc](https://github.com/Redocly/redoc) - 📘  OpenAPI/Swagger-generated API Reference Documentation
 - [nukeop/nuclear](https://github.com/nukeop/nuclear) - Streaming music player that finds free music for you
-- [reeywhaar/want-my-rss](https://github.com/reeywhaar/want-my-rss) - RSS features for Firefox
+- [reeywhaar/want-my-rss](https://github.com/reeywhaar/want-my-rss) - The RSS features Firefox dropped: finds the feeds on a page, previews them and subscribes in one click.
 - [devhubapp/devhub](https://github.com/devhubapp/devhub) - TweetDeck for GitHub - Filter Issues, Activities & Notifications - Web, Mobile & Desktop with 99% code sharing between them
 - [tailwindlabs/tailwindcss](https://github.com/tailwindlabs/tailwindcss) - A utility-first CSS framework for rapid UI development.
 - [fingerprintjs/fingerprintjs](https://github.com/fingerprintjs/fingerprintjs) - The most advanced free and open-source browser fingerprinting library
