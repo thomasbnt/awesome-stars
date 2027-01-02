@@ -1085,7 +1085,7 @@
 - [JessicaSachs/petite](https://github.com/JessicaSachs/petite) - 
 - [lucide-icons/lucide](https://github.com/lucide-icons/lucide) - Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital proj
 - [hattipjs/hattip](https://github.com/hattipjs/hattip) - Like Express, but for the future
-- [ExEr7um/vue3-vscode-snippets](https://github.com/ExEr7um/vue3-vscode-snippets) - Vue 3 snippets for VS Code
+- [ExEr7um/vue3-vscode-snippets](https://github.com/ExEr7um/vue3-vscode-snippets) - 100+ snippets for Vue 3, Vue Router, Pinia, Nuxt, Vitest and Histoire.
 - [Kong/insomnia](https://github.com/Kong/insomnia) - The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage.
 - [prisma/orm](https://github.com/prisma/orm) - The Prisma ORM: write your application in TypeScript with human-readable queries instead of SQL. Host your database on Prisma Postgres and your app on Prisma Compute.
 - [tiramisulabs/seyfert](https://github.com/tiramisulabs/seyfert) - 🧙‍♂️ TypeScript framework for Discord bots: typed commands, configurable cache, sharding across workers and plugins. Node.js and Bun.
@@ -1262,7 +1262,7 @@
 - [thomasbnt/devtoprofile](https://github.com/thomasbnt/devtoprofile) - An example of getting data from the dev.to API to display its own articles.
 - [thomasbnt/DW_P7_Groupomania_frontend_OC](https://github.com/thomasbnt/DW_P7_Groupomania_frontend_OC) - Projet n°7 OpenClassrooms Développeur Web. — Partie Frontend.
 - [lmarschall/foodover](https://github.com/lmarschall/foodover) - A progressive web app to utilize your leftover products.
-- [kernoeb/drapeau-du-jour](https://github.com/kernoeb/drapeau-du-jour) - Drapeau du jour / Flag of the day
+- [kernoeb/drapeau-du-jour](https://github.com/kernoeb/drapeau-du-jour) - 🏁 Drapeau du jour: a daily game where you guess the country and the capital of a new flag
 - [Cv-Keep/cvkeep-frontend](https://github.com/Cv-Keep/cvkeep-frontend) - Cv Keep front end official repository
 - [DidoMarchet/starter-kit-nuxt-locomotive-scroll](https://github.com/DidoMarchet/starter-kit-nuxt-locomotive-scroll) - Simple starter kit to use Locomotive Scroll and Nuxt without giving it a second though.
 - [sansil/vt-notifications](https://github.com/sansil/vt-notifications) - A headless vue notification library to use with tailwind
